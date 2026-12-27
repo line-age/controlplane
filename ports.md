@@ -32,6 +32,7 @@ variable, defaulting to this table, so one machine can still move one.
 | `release` | 47170 | 47170 | reserved |
 | `backport` | 47180 | 47180 | reserved (imports are jobs and bind nothing) |
 | `studio` | 47190 | 47190 | Agent service (answers the chat) |
+| | | 47199 | Postgres (the backend's: people's chats with the Agent) |
 
 A new repo takes the next free block. A new service takes the next free number in its
 repo's block, and gets a row here in the same PR that adds it to Compose.
