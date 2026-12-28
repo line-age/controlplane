@@ -241,6 +241,11 @@ count with the rule that produced it and the set of sections it selects. It writ
 to `store`.
 **Depends on:** `store`, read only, with a pipeline token of its own.
 
+A person can have several chats. What was said is kept by the Agent, one thread a chat;
+Studio's backend keeps the list, in a PostgreSQL database of its own: whose each chat is,
+its title and its times. Only their author sees them, and nothing in them is a claim. What a person accepts or proposes
+from a chat goes to `store` like any other write.
+
 It says only what it read from `store`, the sources `store` holds and the app's own help
 text. Nothing comes from the model's memory, and code checks every answer against what was
 read before it is shown. A conclusion `store` does not state is allowed only when marked
